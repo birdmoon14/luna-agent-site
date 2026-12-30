@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Luna AgentのGoogleユーザーデータの取得、利用、共有、保存および削除に関する方針。">
+<title>プライバシーポリシー | Luna Agent</title>
+<link rel="icon" type="image/png" href="assets/logo.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap"><a class="brand" href="index.html"><img src="assets/logo.png" alt="" width="40" height="40">Luna Agent</a><nav aria-label="メインナビゲーション"><a href="index.html">ホーム</a><a href="privacy.html" aria-current="page">プライバシー</a><a href="terms.html">利用規約</a></nav></div></header>
+<main class="wrap">
+<article><h1>プライバシーポリシー</h1><p class="meta">制定日：2026年12月30日</p>
+<p class="intro">Luna Agent（以下「本アプリ」）は開発者本人が利用する個人専用AIアシスタントです。本ポリシーは、開発中のGoogle連携を含む予定されたデータの取り扱いを説明します。連携の利用開始前に実装と設定を確認し、取り扱いが変わる場合は本ポリシーを更新します。</p>
+<section><h2>1. 取得するGoogleユーザーデータ</h2><p>本人がOAuth認証で許可した範囲内で、以下を読み取る予定です。</p><ul><li>Google Calendar：カレンダーと予定の名称、日時、終日予定かどうかなど、日程整理に必要な情報。</li><li>Google Tasks：タスクリストとタスクの名称、期限、完了状態など、タスク整理に必要な情報。</li><li>OAuth認証情報：アクセス権の維持に必要なアクセストークンとリフレッシュトークン。</li></ul><p>利用するスコープは calendar.readonly と tasks.readonly です。現段階ではGoogle上の予定やタスクの作成、変更、削除は対象外です。</p></section>
+<section><h2>2. 利用目的</h2><p>取得した情報は、本人に予定や未完了タスクを知らせ、優先順位や日々の行動計画を提案するために使用します。広告配信、販売、本人のための機能と無関係な目的には使用しません。</p></section>
+<section><h2>3. 外部サービスへの送信</h2><p>本アプリはOpenClawを利用し、Discordを操作・通知の窓口とする構成です。本人が許可した機能の実行に必要な範囲で、予定やタスクの情報がOpenAIのAI処理サービスへ送信され、処理結果が本人のDiscordチャネルへ送信される場合があります。</p><p>Googleユーザーデータは汎用AIモデルの学習・改善のために提供しません。Google連携の稼働前に、AIサービスのデータ管理設定と利用条件がこの方針を満たすことを確認します。満たせない構成ではGoogleユーザーデータを送信しません。認証トークンはAIモデルへの入力やDiscord通知に含めません。</p></section>
+<section><h2>4. 保存・保護・削除</h2><p>Googleの認証情報は本人が管理する環境内の専用ディレクトリに保管し、アクセス権を制限する設計です。取得データは必要な処理に利用し、不要な長期保存を行わない方針です。生成された回答や処理履歴には情報の一部が含まれ、OpenClawの会話履歴、Discordのメッセージ、AIサービスの処理記録などに残る可能性があります。外部サービス側の保存期間は各サービスの条件・設定に従います。</p><p>本人はローカルの認証情報や会話履歴、Discord上の投稿を管理・削除できます。連携解除だけでは既存履歴は自動削除されないため、不要になった情報は各保存先で削除します。</p></section>
+<section><h2>5. Googleとの連携解除</h2><p><a href="https://myaccount.google.com/connections">Googleアカウントの接続管理</a>からLuna Agentのアクセス権を取り消せます。解除後は本アプリのローカル認証情報も削除してください。</p></section>
+<section><h2>6. Googleのユーザーデータポリシー</h2><p>本アプリのGoogle APIから受け取る情報の使用は、使用制限の要件を含む<a href="https://developers.google.com/terms/api-services-user-data-policy?hl=ja">Google API サービスのユーザーデータに関するポリシー</a>および<a href="https://developers.google.com/workspace/workspace-api-user-data-developer-policy?hl=ja">Google Workspaceのユーザーデータとデベロッパーポリシー</a>に従う方針です。</p></section>
+<section><h2>7. このウェブサイトについて</h2><p>本サイトはGitHub Pages上の静的な紹介サイトです。独自のCookie、アクセス解析タグ、入力フォーム、Googleデータ取得機能は設置していません。ホスティング事業者によるアクセス情報の取り扱いについては<a href="https://docs.github.com/ja/site-policy/privacy-policies/github-general-privacy-statement">GitHubのプライバシーに関する声明</a>を参照してください。</p></section>
+<section><h2>8. お問い合わせ・改定</h2><p>本アプリのデータ取り扱いに関する連絡先は、GoogleのOAuth同意画面に記載されているユーザーサポートメールです。機能や取り扱いを変更する際は、必要に応じて本ページを更新します。</p></section>
+</article>
+</main>
+<footer><div class="wrap"><span>© 2026 Luna Agent</span><nav aria-label="フッターナビゲーション"><a href="privacy.html">プライバシーポリシー</a><a href="terms.html">利用規約</a></nav></div></footer>
+</body>
+</html>

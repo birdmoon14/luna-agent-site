@@ -1,2 +1,15 @@
-# luna-agent-site
-Official website for Luna Agent
+# Luna Agent
+個人専用AIアシスタントの紹介サイト。静的HTML/CSSのみ。
+
+## 公開方法
+1. ZIPを展開し、このディレクトリ内のファイル（assetsフォルダを含む）を GitHub リポジトリの main ブランチ直下へアップロード。
+2. Settings > Pages > Build and deployment > Source: Deploy from a branch。
+3. main / (root) を選択して保存。
+4. 公開後、ホーム・プライバシー・利用規約のページを確認。
+
+## 公開前・Google連携稼働前の確認
+- プライバシーポリシーは開発中の読み取り専用連携を前提とした方針。実際に取得する項目、AIへの送信、会話履歴、保存と削除を実装時に確認する。
+- OpenAI等の利用条件・設定がGoogleデータの学習・改善への使用禁止を満たすことを確認するまで、実データを送信しない。
+- OAuth認証情報、トークン、個人の予定やタスクなどは公開リポジトリへ入れない。
+- 問い合わせ先はOAuth同意画面のサポートメールを参照する記載になっている。
+- Googleによるドメイン所有権確認やOAuth審査への適合は未確認。
